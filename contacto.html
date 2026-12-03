@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Espeletia Lodge</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="css/site.css" rel="stylesheet">
+  <link href="css/contacto.css" rel="stylesheet">
+</head>
+<body>
+  <a class="visually-hidden-focusable position-absolute top-0 start-0 m-2 p-2 bg-white text-dark rounded" style="z-index:2000" href="#contacto">Saltar al contenido</a>
+  <header>
+    <nav data-bs-theme="dark" aria-label="Menú principal" class="navbar navbar-expand-lg nav-transparente fixed-top">
+      <div class="container">
+        <a href="index.html" class="navbar-brand">Espeletia</a>
+        <button type="button" class="navbar-toggler border-0" data-bs-toggle="collapse" data-bs-target="#menu-principal" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="menu-principal" class="collapse navbar-collapse">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+            <li class="nav-item"><a href="servicios.html" class="nav-link">Servicios</a></li>
+            <li class="nav-item"><a href="galeria.html" class="nav-link">Galería</a></li>
+            <li class="nav-item"><a href="historia.html" class="nav-link">Historia</a></li>
+          </ul>
+          <a href="contacto.html" aria-current="page" class="btn-sitio-claro">Contáctanos</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="iasyoly" class="hero hero-interno">
+      <div class="overlay" aria-hidden="true"></div>
+      <div class="hero-contenido">
+        <span class="eyebrow">Espeletia Lodge</span>
+        <h1 class="mt-3">Contacto</h1>
+      </div>
+    </section>
+    <section id="contacto" class="seccion fondo-claro">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <span class="eyebrow">Escríbenos</span>
+            <h2 class="font-titulo display-6 mt-3 mb-4">Hablemos</h2>
+            <p class="text-secondary mb-4">Contáctanos para consultar disponibilidad, habitaciones y experiencias.</p>
+            <address class="contacto-datos">
+              <p><i class="bi bi-geo-alt texto-primario me-2" aria-hidden="true"></i><span>Vía a Morán, El Ángel<br><small class="text-secondary">Carchi, Ecuador</small></span></p>
+              <p><i class="bi bi-map texto-primario me-2" aria-hidden="true"></i><a href="https://www.google.com/maps/search/?api=1&amp;query=0.7051795%2C-77.9777435" target="_blank" rel="noopener noreferrer">Ver ubicación en Google Maps</a></p>
+              <p><i class="bi bi-telephone texto-primario me-2" aria-hidden="true"></i><a href="tel:+593995621296">+593 99 562 1296</a></p>
+              <p><i class="bi bi-envelope texto-primario me-2" aria-hidden="true"></i><a href="mailto:contacto@espeletialodge.com">contacto@espeletialodge.com</a></p>
+            </address>
+          </div>
+          <div class="col-lg-7">
+            <form method="post" action="#" class="p-4 p-md-5 bg-white rounded-4 shadow-sm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label">Nombre</label>
+                  <input type="text" name="nombre" id="nombre" autocomplete="name" required class="form-control">
+                </div>
+                <div class="col-md-6">
+                  <label for="correo" class="form-label">Correo electrónico</label>
+                  <input type="email" name="correo" id="correo" autocomplete="email" required class="form-control">
+                </div>
+                <div class="col-12">
+                  <label for="telefono" class="form-label">Teléfono</label>
+                  <input type="tel" name="telefono" id="telefono" autocomplete="tel" class="form-control">
+                </div>
+                <div class="col-12">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea name="mensaje" id="mensaje" rows="5" required class="form-control"></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-sitio">Enviar mensaje</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+        <section class="ubicacion-mapa" aria-labelledby="ubicacion-titulo">
+          <div class="ubicacion-encabezado">
+            <div>
+              <span class="eyebrow">Cómo llegar</span>
+              <h2 id="ubicacion-titulo" class="font-titulo display-6 mt-3 mb-2">Visítanos en El Ángel</h2>
+              <p class="text-secondary mb-0">Espeletia Lodge · Vía a Morán, El Ángel, Carchi</p>
+            </div>
+            <a class="btn-sitio" href="https://www.google.com/maps/dir/?api=1&amp;destination=0.7051795%2C-77.9777435" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-sign-turn-right me-2" aria-hidden="true"></i>Cómo llegar
+            </a>
+          </div>
+          <div class="mapa-marco">
+            <iframe
+              src="https://maps.google.com/maps?q=0.7051795%2C-77.9777435&amp;z=15&amp;output=embed"
+              title="Mapa de Espeletia Lodge, Vía a Morán, El Ángel, Carchi"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

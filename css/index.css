@@ -1,0 +1,89 @@
+* { box-sizing: border-box; } body {margin: 0;}#ielhaz{max-width:820px;}#iwtseh{z-index:2;}#inarg5{background-image:url(../assets/imagen-2.svg);}#ivzzhg{background-image:url("../assets/whatsapp-image-2026-11-04-at-6-25-17-pm.jpeg");background-size:cover;background-position:center;background-repeat:no-repeat;font-weight:300;}#il44l43{font-family:Arial, sans-serif;font-size:19px;text-align:start;background-color:rgb(238, 233, 220);}#ioju37i{margin:0px 0px 18px;padding:0px;scroll-behavior:smooth;line-height:1.8;color:rgb(24, 37, 31);font-family:Arial, sans-serif;font-size:medium;text-align:start;background-color:rgb(238, 233, 220);}#iokkna9{margin:0px 0px 18px;padding:0px;scroll-behavior:smooth;line-height:1.8;color:rgb(24, 37, 31);font-family:Arial, sans-serif;font-size:medium;text-align:start;background-color:rgb(238, 233, 220);}#intro{background-image:url("../assets/whatsapp-image-2026-11-04-at-6-02-04-pm.jpeg");background-size:cover;background-position:center;background-repeat:no-repeat;}#destacados{background-image:url("../assets/whatsapp-image-2026-11-04-at-6-02-20-pm.jpeg");background-size:cover;background-position:center;background-repeat:no-repeat;}#irphol{width:1px;max-width:1px;background-color:#1a1717;font-weight:700;font-size:14px;text-align:left;text-shadow:0 0 0 black;}#experiencias{background-image:url("../assets/whatsapp-image-2026-11-04-at-6-06-11-pm.jpeg");background-size:cover;background-position:center;background-repeat:no-repeat;}#iixquf{height:483px;}#i29orz{height:679px;}#i76gbpe{height:673px;width:575px;}#ixa38k{background-image:url("../assets/whatsapp-image-2026-11-04-at-6-06-36-pm.jpeg");background-size:cover;background-position:center;background-repeat:no-repeat;}#iun01x{background-image:url("../assets/whatsapp-image-2026-11-04-at-6-06-17-pm.jpeg");background-size:cover;background-position:center;background-repeat:no-repeat;}#icv49j{background-image:url("../assets/whatsapp-image-2026-11-04-at-6-06-11-pm-2.jpeg");background-size:cover;background-position:center;background-repeat:no-repeat;}#i1kyrc{width:563px;height:422px;}#i3x8xg3{width:562px;height:410px;}#ib4gzs{background-image:url("../assets/whatsapp-image-2026-11-04-at-6-03-02-pm.jpeg");background-size:cover;background-position:center;background-repeat:no-repeat;}#ixxewf{width:302px;}#i44vk9{font-family:Arial, sans-serif;font-size:14px;font-weight:400;letter-spacing:3px;text-align:start;background-color:rgb(38, 61, 50);}#iotmdp{margin:0px;padding:0px;scroll-behavior:smooth;}#itxuzf{margin:0px 0px 30px;padding:0px;scroll-behavior:smooth;font-size:50px;line-height:1;color:rgb(255, 255, 255);font-family:Arial, sans-serif;}#inct1l{color:rgb(255, 255, 255);font-family:Arial, sans-serif;font-size:medium;background-color:rgb(38, 61, 50);}#i3dz6v{margin:0px;padding:0px;scroll-behavior:smooth;color:rgb(255, 255, 255);font-family:Arial, sans-serif;font-size:medium;background-color:rgb(38, 61, 50);}#i5zmpd{margin:0px;padding:0px;scroll-behavior:smooth;color:rgb(255, 255, 255);font-family:Arial, sans-serif;font-size:medium;background-color:rgb(38, 61, 50);}#iuewil{margin:0px;padding:0px;scroll-behavior:smooth;color:rgb(255, 255, 255);font-family:Arial, sans-serif;font-size:medium;background-color:rgb(38, 61, 50);}#ir2vwf{color:rgb(135, 145, 136);font-family:Arial, sans-serif;font-size:17px;text-align:center;background-color:rgb(18, 28, 23);}#i5f4gsw{color:#030504;text-align:left;font-family:Times New Roman, Times, serif;font-weight:700;line-height:-3px;font-size:21px;}#ikpzzt{font-weight:600;color:#ffc107;}#inpujf{color:#20c997;}#i9sl8f{font-family:Times New Roman, Times, serif;padding:0px 0px 0px 0px;}#i1hzbl{text-align:left;}#izjm0z9{font-size:19px;}#i6vfyli{color:rgb(120, 132, 125);font-family:"Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;font-size:12px;background-color:rgb(245, 246, 242);}#ibsxxl{font-family:Times New Roman, Times, serif;box-shadow:0 0 5px 0 black ;border-color:#d3baba;}#ifmm7cp{font:700 18px "Playfair Display";margin:-5px 0px 10px 0px;background-color:rgba(255, 255, 255, 0.85);color:rgb(61, 40, 23);font-family:Times New Roman, Times, serif;font-size:21px;}#icvwwti{font:700 18px "Playfair Display";margin:0px 0px 8px;background-color:rgba(255, 255, 255, 0.85);color:rgb(61, 40, 23);}#i30gazg{font:700 18px "Playfair Display";margin:0px 0px 8px;background-color:rgba(255, 255, 255, 0.85);color:rgb(61, 40, 23);}#im4t2zw{font:700 18px "Playfair Display";margin:0px 0px 8px;background-color:rgba(255, 255, 255, 0.85);color:rgb(61, 40, 23);}@media (max-width: 575px){#i1kyrc{width:340px;}}
+body#iyds #intro {
+  background-image: linear-gradient(rgba(244, 241, 232, .9), rgba(244, 241, 232, .9)), url("../assets/whatsapp-image-2026-11-04-at-6-02-04-pm.jpeg");
+}
+body#iyds #destacados {
+  background-image: linear-gradient(rgba(244, 241, 232, .88), rgba(244, 241, 232, .88)), url("../assets/whatsapp-image-2026-11-04-at-6-02-20-pm.jpeg");
+}
+body#iyds #experiencias {
+  background-image: linear-gradient(rgba(244, 241, 232, .9), rgba(244, 241, 232, .9)), url("../assets/whatsapp-image-2026-11-04-at-6-06-11-pm.jpeg");
+}
+body#iyds #ixa38k {
+  background-image: linear-gradient(rgba(244, 241, 232, .9), rgba(244, 241, 232, .9)), url("../assets/whatsapp-image-2026-11-04-at-6-06-36-pm.jpeg");
+}
+body#iyds #iun01x {
+  background-image: linear-gradient(rgba(244, 241, 232, .9), rgba(244, 241, 232, .9)), url("../assets/whatsapp-image-2026-11-04-at-6-06-17-pm.jpeg");
+}
+body#iyds #icv49j {
+  background-image: linear-gradient(rgba(244, 241, 232, .9), rgba(244, 241, 232, .9)), url("../assets/whatsapp-image-2026-11-04-at-6-06-11-pm-2.jpeg");
+}
+body#iyds #il44l43,
+body#iyds #ioju37i,
+body#iyds #iokkna9,
+body#iyds #irphol,
+body#iyds #i44vk9,
+body#iyds #inct1l,
+body#iyds #i3dz6v,
+body#iyds #i5zmpd,
+body#iyds #iuewil,
+body#iyds #ir2vwf,
+body#iyds #i6vfyli,
+body#iyds #ifmm7cp,
+body#iyds #icvwwti,
+body#iyds #i30gazg,
+body#iyds #im4t2zw {
+  background-color: transparent;
+}
+body#iyds #irphol {
+  width: auto;
+  max-width: none;
+  text-shadow: none;
+}
+body#iyds #ioju37i,
+body#iyds #iokkna9 {
+  color: #35463a;
+  font-family: var(--fuente-texto);
+}
+body#iyds #il44l43,
+body#iyds #i44vk9,
+body#iyds #inct1l,
+body#iyds #i3dz6v,
+body#iyds #i5zmpd,
+body#iyds #iuewil,
+body#iyds #ir2vwf,
+body#iyds #i6vfyli,
+body#iyds #ifmm7cp,
+body#iyds #icvwwti,
+body#iyds #i30gazg,
+body#iyds #im4t2zw {
+  font-family: var(--fuente-texto);
+}
+body#iyds #i5f4gsw {
+  color: #263d32;
+  font-family: var(--fuente-texto);
+  line-height: 1.5;
+}
+body#iyds #ikpzzt {
+  color: var(--sitio-primario);
+}
+body#iyds #inpujf {
+  color: #4d6657;
+}
+body#iyds #ilrbne {
+  color: #f7f5ef;
+  font-family: var(--fuente-texto);
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  font-weight: 400;
+  letter-spacing: .03em;
+  text-transform: none;
+}
+body#iyds #i6vfyli {
+  color: #536157;
+  font-size: .9rem;
+}
+body#iyds #ifmm7cp,
+body#iyds #icvwwti,
+body#iyds #i30gazg,
+body#iyds #im4t2zw {
+  color: #fff;
+}
